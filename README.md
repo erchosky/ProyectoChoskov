@@ -13,6 +13,10 @@ La versión 0.5.1 incorpora correcciones de entrada táctil, equipamiento y guar
 
 ---
 
+## Por dónde empezaría
+
+La primera incursión es donde mejor se entiende el ciclo del juego. Entras con el equipo que has preparado, recoges lo que encuentras y decides cuándo salir. Si juegas en móvil, el apartado de controles cuenta cómo están repartidas las acciones con la pantalla en horizontal.
+
 ## Empezar desde GitHub o el ZIP
 
 1. Instala **Godot 4.7.2 estándar**. El motor y los SDK no están incluidos.
