@@ -1,5 +1,10 @@
 # Proyecto Choskov · La descarga
 
+Me mola el concepto de los juegos de extracción y quería probar hasta dónde podía llegar haciendo uno mediante vibecoding. Proyecto Choskov es mi intento de hacer un juego 3D de extracción para un jugador, PvE y sin necesidad de estar conectado a Internet.
+
+Está hecho con Godot y pensado para jugar en móvil en horizontal. Sigue siendo un prototipo, con incursiones, equipamiento, guardado y controles táctiles; no todas las plataformas y dispositivos están validados todavía.
+
+
 Juego de extracción 3D, PvE, de un jugador y sin conexión. Está preparado para Android e iPhone en horizontal y desarrollado con Godot 4.7.2, GDScript y el renderizador Compatibility.
 
 La versión 0.5.1 incorpora correcciones de entrada táctil, equipamiento y guardado. Es un prototipo con identidad, personajes, escenarios y sonidos originales; la verificación en dispositivos y sus límites se detallan más abajo.
